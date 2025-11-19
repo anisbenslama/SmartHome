@@ -4,8 +4,14 @@ import { Component, signal } from '@angular/core';
   selector: 'app-root',
   templateUrl: './app.html',
   standalone: false,
-  styleUrl: './app.css'
+  styleUrls: ['./app.css']
 })
 export class App {
   protected readonly title = signal('AngularProject');
+
+  appareilList = [
+    { name: 'Machine à laver', status: 'Éteint' },
+    { name: 'TV', status: 'Allumé' },
+    { name: 'Climatiseur', status: 'Éteint' }
+  ];
 }
